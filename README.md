@@ -18,7 +18,7 @@ The pipeline uses an AWS EC2-hosted Harness Linux Delegate and EC2 IAM role auth
 
 ## 🏗️ Architecture Diagram
 
-![Terraform with Harness AI Architecture](Architucture/architecture.png)
+![Terraform with Harness AI Architecture](Architucture/architucture.png)
 
 ## 📸 Pipeline Execution
 
